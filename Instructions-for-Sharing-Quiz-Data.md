@@ -6,7 +6,10 @@ Here are the steps to load the fake data:
 
 1) Drop your database:
 $ psql
+
 >>> DROP DATABASE flashcards;
+
+
 >>> createdb flashcards;
 
 exit() or control d to exit (I think)
